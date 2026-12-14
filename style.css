@@ -135,14 +135,13 @@ h3, summary strong { font-size: 1.35rem; font-weight: 540; letter-spacing: -.032
 .section-head { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: 2rem }
 .work-switch { min-height: 2.75rem; color: #c1c9d7; font-size: .96rem; font-weight: 460 }
 .work-switch .icon { stroke-width: 1.9; width: 1.2rem }
-.work { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 1.75vw, 1.6rem) }
-.project { position: relative; min-width: 0; overflow: hidden; border-radius: 1.15rem; background: #10131c }
+.work { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1rem, 1.75vw, 1.6rem) }
+.project { position: relative; min-width: 0; overflow: hidden; border-radius: 1.15rem; background: #10131c; scroll-margin-top: 1.25rem }
 .cover { display: block; width: 100%; height: auto; object-fit: cover; object-position: var(--focus, 50%) center }
 .graphic { display: grid; place-items: center; aspect-ratio: 16/9; color: white }
 .graphic .icon { width: 30%; height: 42%; stroke-width: 1.35 }
 .resume-art { background: linear-gradient(125deg,#175887,#629cdb) }
 .python-art { background: linear-gradient(125deg,#21535a,#499483) }
-.deck-art { background: linear-gradient(125deg,#73273f,#b2555d) }
 .caption { padding: clamp(1.1rem,1.8vw,1.8rem) }
 .caption p { color: #c0cada; margin-top: .3rem; font-size: 1rem; letter-spacing: -.015em }
 .caption h3 { font-size: clamp(1.48rem, 2vw, 1.9rem); letter-spacing: -.04em; font-weight: 580 }
@@ -154,8 +153,8 @@ h3, summary strong { font-size: 1.35rem; font-weight: 540; letter-spacing: -.032
 pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 1rem; background: #06090d; border-radius: .65rem; color: #98ddb6 }
 code { font: .9rem var(--mono) }
 .work.interactive .details { display: none }
-.featured .project:nth-child(n+4) { display: none }
-.featured .project { aspect-ratio: 1.14; display: flex; align-items: flex-end; isolation: isolate }
+.featured .project:nth-child(n+5) { display: none }
+.featured .project { aspect-ratio: .86; display: flex; align-items: flex-end; isolation: isolate }
 .featured .cover { position: absolute; z-index: -2; inset: 0; height: 100%; transition: transform .55s cubic-bezier(.25,.7,.4,1) }
 .featured .project::before {
   content: "";
@@ -265,9 +264,14 @@ footer { display: flex; align-items: center; justify-content: space-between; pad
 @media (min-width: 108rem) {
   .panorama { background-size: 100% auto; background-position: center 17% }
 }
+@media (min-width: 75.01rem) and (max-width: 82rem) {
+  .featured .caption { padding-left: 1rem }
+  .featured .round { width: 2.25rem; height: 2.25rem; right: 1rem }
+}
 @media (max-width: 75rem) {
   :root { --gutter: 5vw }
-  .featured .project { aspect-ratio: .97 }
+  .work { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .featured .project { aspect-ratio: 1.5 }
   .lede { width: 42vw }
   .hero-body { min-height: 32.5rem }
   .panorama { background-size: 110% 100%; background-position-x: 48% }
@@ -284,11 +288,7 @@ footer { display: flex; align-items: center; justify-content: space-between; pad
   .lede { width: 49vw }
   .local { bottom: 1.4rem }
   .featured { gap: .9rem }
-  .featured .project { border-radius: .95rem; aspect-ratio: .86 }
-  .featured .caption { padding: 1rem .9rem }
-  .featured .caption h3 { font-size: 1.35rem }
-  .featured .caption p { font-size: .92rem }
-  .featured .round { width: 2.1rem; height: 2.1rem; top: .8rem; right: .8rem }
+  .featured .project { border-radius: .95rem; aspect-ratio: 1.35 }
   .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem }
   .split { grid-template-columns: 1fr 2.2fr }
   summary { gap: 1rem }

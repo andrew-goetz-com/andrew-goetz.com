@@ -8,7 +8,7 @@ Run `python -m http.server 4870 --bind 127.0.0.1` from the repository root and o
 
 ## Editing
 
-- Edit the page content and project entries in `index.html`. The first three project articles appear in Selected work. All articles are visible without JavaScript.
+- Edit the page content and project entries in `index.html`. The first four project articles appear in Selected work. All articles are visible without JavaScript.
 - Adjust the layout and breakpoints in `style.css`. The mobile header takes over at 48rem.
 - `site.js` adds project dialogs, navigation, Spokane local time, and email copying. Run `node --check site.js` after changes.
 
@@ -21,5 +21,5 @@ Serve `index.html`, `style.css`, `site.js`, `assets/`, and `images/profile.jpg` 
 - The original profile photo is in `images/profile.jpg`.
 - The Knight Blitz, ChemBox, and AGIGUI illustrations are from Andrew’s [AGIGUI studio](https://www.agigui.com/).
 - The eight game covers in `assets/roblox/` come from AGIGUI and Andrew’s [Roblox catalog](https://www.roblox.com/users/116765964/profile/).
-- The mountain panorama and TalkWithAGI illustration were generated for this portfolio with OpenAI image generation.
+- The mountain panorama, TalkWithAGI illustration and DeckTilt cover were generated with OpenAI image generation.
 - Geist and Geist Mono are self-hosted under the [SIL Open Font License](assets/OFL.txt).
